@@ -1,23 +1,32 @@
 <p align="center"><img src="https://raw.githubusercontent.com/xerocodee/InfraBoard/master/public/logo.png" alt="InfraBorad"/></p>
 
-<h2 align="center">XeroCodee InfraBorad</h2>
+<h2 align="center">InfraBoard - Visual Cloud Infrastructure Management</h2>
 
-<h4 align="center"> Cloud infrastructures should be designed and managed collaboratively and visually. Get your IaC standardised.</h4>
 
----
+Welcome to InfraBoard, the end-to-end solution for visually building and managing cloud infrastructures. Simplify your infrastructure management with our intuitive, collaborative, and innovative tool.
 
-### InfraBorad
+## 🌟 Features
 
-A complete solution for managing and building cloud infrastructures visually is InfraBoard. It facilitates the centralization of your cloud and standardises the construction of the infrastructure, giving your company the option to establish a self-serve model.
+- **Visual Interface**: Design your cloud architecture visually and let InfraBoard auto-generate the code.
+- **Seamless Automation**: Integrate easily with existing processes, accelerating automation.
+- **Centralized Management**: Manage all your cloud infrastructures in one place.
+- **Efficiency & Templates**: Utilize our DRY architecture templates and integrated CI/CD engine.
+- **Standardization & Best Practices**: Streamline your processes with embedded best practices.
 
-It is a cooperative, cutting-edge solution that incorporates IaC best practices natively and automatically enforces security using an integrated CI/CD engine.
+## ⚙️ InfraBoard & Terraform
 
-- With InfraBoard, you only need to complete the task once thanks to its visual and intuitive approach.
+Leverage the power of Terraform without the hassle of manual coding. InfraBoard uses Terraform as an execution layer, offering an efficient ecosystem for managing cloud infrastructures.
 
-- The code is automatically produced as you design. 📌 It supports your modules, expedites automation, and integrates with current processes with ease.
+## 🚀 Why InfraBoard?
 
-- Your source code repository is just one git push away. 👌 It streamlines the administration of every cloud infrastructure you have.
+- Migrate to IaC & Terraform with ease.
+- Standardize your cloud infrastructure processes.
+- Real-time documentation and version tracking.
+- Multi-cloud design.
+- Build trust with clear, documented processes.
+- Integrated best practices and CI/CD engine.
+- Save time across various operations.
 
-- There is just one solution to handle all aspects of cloud infrastructure, eliminating the need for ten distinct tools with various maintenance requirements and learning curves. 👌 It facilitates quick and effective creation and upkeep of your cloud infrastructures.
+## 🛠 How It Works
 
-- Use our integrated CI/CD engine and architecture templates to DRY (Don't Repeat Yourself). 📌 It facilitates the development and upkeep of internal standards as well as the integration of best practices and process streamlining.
+InfraBoard combines synchronous and asynchronous services for a streamlined experience. Our frontend uses CDNs for low latency, while our backend spans key global regions.
