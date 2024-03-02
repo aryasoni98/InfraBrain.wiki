@@ -38,7 +38,6 @@ Run this command to execute your Jest tests.
 npm run test:unit
 npm run test:unit:update // Update Snapshots
 ```
-
 Run one of these commands to run your integration and e2e tests.
 
 ```
@@ -52,7 +51,4 @@ To verify your static typing, run the following command:.
 ```
 npm run type:check
 ```
-
-## 🧱 Tech Stack
-![Technologies](https://raw.githubusercontent.com/xerocodee/InfraBoard/master/public/images/Technologies.png)
 
