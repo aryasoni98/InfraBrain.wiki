@@ -16,7 +16,7 @@
   - **Terraform:** Writing infrastructure as code to provision and manage any cloud, infrastructure, or service.
   - **Ansible:** Automating cloud provisioning, configuration management, and application deployments.
 
-## Designer Department
+## Designer Department [Figma File](https://www.figma.com/file/HALTRuGqqInPg3VQ0kMwH2/InfraBoard?type=design&node-id=0%3A1&mode=design&t=GNyhaHaAAO4b4RgK-1)
 
 ### UX/UI Designers
 - **Tools:**
