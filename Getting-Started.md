@@ -1,54 +1,44 @@
-## 👶 Getting Started
-Here you will find all the available npm commands.
+## Getting Started
+Discover all available npm commands to manage your project.
 
-### 👨‍💻 Develop
-Use this command to develop local.
-
+### Development
+To work on the application locally:
 ```
 npm run dev
 ```
 
-### 🏗 Build
-This will create an optimized production build.
-
+### Build
+Create an optimized build for production:
 ```
 npm run build
 ```
 
-### 🏃Run
-Use this command to run your application on the server.
-
+### Run
+Launch your application on a server:
 ```
 npm run start
 ```
 
-### 🔎 Well structured code
-You can run one of the following commands to lint your code:.
+### Docker Commands
+For container management, use these Docker Compose commands:
 
+**Start Staging Environment:**
+Builds and runs the development setup:
 ```
-npm run lint // JS & CSS
-npm run lint:scss
-npm run lint:js
-```
-
-### 🪲 Test
-Run this command to execute your Jest tests.
-
-```
-npm run test:unit
-npm run test:unit:update // Update Snapshots
-```
-Run one of these commands to run your integration and e2e tests.
-
-```
-npm run cypress // Command Line
-npm run cypress:open // GUI
+docker-compose up app-stage
 ```
 
-### 🥷 Typescript
-To verify your static typing, run the following command:.
-
+**Start Production Environment:**
+Builds and runs the production setup:
 ```
-npm run type:check
+docker-compose up app-prod
 ```
 
+**Run All Services:**
+To start both environments simultaneously or in detached mode (`-d`):
+```
+docker-compose up
+docker-compose up -d  # For detached mode
+```
+
+These instructions ensure clarity and completeness for managing project environments.
