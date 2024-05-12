@@ -25,20 +25,8 @@ For container management, use these Docker Compose commands:
 **Start Staging Environment:**
 Builds and runs the development setup:
 ```
-docker-compose up app-stage
-```
-
-**Start Production Environment:**
-Builds and runs the production setup:
-```
-docker-compose up app-prod
-```
-
-**Run All Services:**
-To start both environments simultaneously or in detached mode (`-d`):
-```
-docker-compose up
-docker-compose up -d  # For detached mode
+docker build -t infraboard .
+docker run -p 3000:3000 infraboard
 ```
 
 These instructions ensure clarity and completeness for managing project environments.
